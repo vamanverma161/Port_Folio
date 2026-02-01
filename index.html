@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Verma | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-transition"></div>
+    
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <a href="#hero" class="sidebar-logo">AMAN VERMA</a>
+        <div class="sidebar-links">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    <!-- Main Navigation Bar (Desktop) -->
+    <nav class="navbar" id="desktopNavbar">
+        <a href="#hero" class="nav-logo">AMAN VERMA</a>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top">↑</button>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="name">Aman Verma</span></h1>
+            <p class="tagline">
+                <span class="typing-text"></span>
+                <span class="typing-cursor">|</span>
+            </p>
+            <p class="hero-description">Frontend Developer & Data Analytics enthusiast specializing in 3D web experiences, modern UI design, and Power BI dashboards.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="glass-card animate-on-scroll">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p class="section-subtitle">Get to know me better</p>
+                <div class="about-content">
+                    <p>I'm a <strong>Frontend Developer</strong> and <strong>Data Analytics enthusiast</strong> with a passion for building high-performance, visually engaging websites and converting data into actionable insights. I specialize in creating immersive 3D web experiences and modern UI designs that captivate users.</p>
+                    <p>My expertise lies in crafting pixel-perfect interfaces using cutting-edge technologies, while my data analytics background allows me to build powerful <strong>Power BI dashboards</strong> that drive business decisions. I believe in the perfect blend of aesthetics and functionality.</p>
+                    <p>I'm passionate about innovation, scalability, and creating impactful digital products that make a difference. Whether it's building stunning 3D web experiences or transforming complex data into clear, actionable insights, I love tackling challenges that push the boundaries of what's possible.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Months Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card animate-on-scroll" style="margin-top: 40px;">
+                <h2 class="section-title">My <span class="highlight">Expertise</span></h2>
+                <p class="section-subtitle">What I bring to the table</p>
+                <div class="about-content">
+                    <p><strong>3D Web Experiences:</strong> I leverage cutting-edge web technologies like Three.js and WebGL to create immersive, interactive 3D elements that elevate user engagement and leave a lasting impression.</p>
+                    <p><strong>Modern UI Design:</strong> Crafting beautiful, intuitive interfaces using React, Vue.js, and modern CSS frameworks. I focus on creating seamless user experiences with attention to every pixel.</p>
+                    <p><strong>Data Analytics & Power BI:</strong> Transforming raw data into meaningful insights through interactive dashboards and visualizations. I help businesses make data-driven decisions with clear, actionable reports.</p>
+                    <p><strong>Scalability & Performance:</strong> Building solutions that grow with your business. I prioritize performance optimization, clean code architecture, and best practices to ensure long-term success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">My <span class="highlight">Skills</span></h2>
+            <p class="section-subtitle animate-on-scroll">Technologies and tools I work with</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll">
+                    <span class="icon">🎨</span>
+                    <h3>Web Development</h3>
+                    <p>Modern frontend technologies</p>
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card animate-on-scroll">
+                    <span class="icon">💻</span>
+                    <h3>Programming</h3>
+                    <p>Programming languages</p>
+                    <div class="skill-tags">
+                        <span>C</span>
+                        <span>Java (Core)</span>
+                        <span>PHP</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card animate-on-scroll">
+                    <span class="icon">🗄️</span>
+                    <h3>Database</h3>
+                    <p>SQL databases</p>
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>XAMPP</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card animate-on-scroll">
+                    <span class="icon">📊</span>
+                    <h3>Data Analytics</h3>
+                    <p>Dashboards & insights</p>
+                    <div class="skill-tags">
+                        <span>Power BI</span>
+                        <span>Excel</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card animate-on-scroll">
+                    <span class="icon">🔧</span>
+                    <h3>Tools & Extra</h3>
+                    <p>Additional skills</p>
+                    <div class="skill-tags">
+                        <span>GitHub</span>
+                        <span>MS Word</span>
+                        <span>MS PowerPoint</span>
+                        <span>Soft Skills</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Work <span class="highlight">Experience</span></h2>
+            <p class="section-subtitle animate-on-scroll">My professional journey</p>
+            
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <span class="date">Present</span>
+                    <h3>Freelance Web Developer</h3>
+                    <div class="company">Travel, IGC</div>
+                    <ul>
+                        <li>Designed and developed modern, responsive, and interactive websites</li>
+                        <li>Created stunning 3D web experiences for clients</li>
+                        <li>Worked independently on client projects from concept to deployment</li>
+                        <li>Delivered high-quality solutions tailored to client requirements</li>
+                    </ul>
+                </div>
+                
+                <div class="timeline-item animate-on-scroll">
+                    <span class="date">1 Month</span>
+                    <h3>Web Development Intern</h3>
+                    <div class="company">TechnoHack</div>
+                    <ul>
+                        <li>Gained hands-on experience in modern web development technologies</li>
+                        <li>Built responsive websites using HTML, CSS, and JavaScript</li>
+                        <li>Collaborated with team members on real-world projects</li>
+                        <li>Learned industry best practices and development workflows</li>
+                    </ul>
+                </div>
+                
+                <div class="timeline-item animate-on-scroll">
+                    <span class="date">1 Month</span>
+                    <h3>Artificial Intelligence Intern</h3>
+                    <div class="company">Bharat Intern</div>
+                    <ul>
+                        <li>Explored AI/ML concepts and practical applications</li>
+                        <li>Worked on data analysis and visualization projects</li>
+                        <li>Developed predictive models and insights from data</li>
+                        <li>Applied AI techniques to solve real-world problems</li>
+                    </ul>
+                </div>
+                
+                <div class="timeline-item animate-on-scroll">
+                    <span class="date">1 Month</span>
+                    <h3>Frontend Web Development Intern</h3>
+                    <div class="company">CodeAlpha</div>
+                    <ul>
+                        <li>Mastered frontend technologies including React and modern CSS</li>
+                        <li>Built interactive user interfaces and components</li>
+                        <li>Optimized websites for performance and accessibility</li>
+                        <li>Worked closely with designers to implement pixel-perfect UIs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Education & <span class="highlight">Certifications</span></h2>
+            <p class="section-subtitle animate-on-scroll">Academic background</p>
+            
+            <div class="education-grid">
+                <div class="education-card animate-on-scroll">
+                    <span class="icon">🎓</span>
+                    <h3>MCA (Master of Computer Applications)</h3>
+                    <div class="institution">ABES Institute of Technology, Ghaziabad</div>
+                    <div class="year">2024 – 2026 | Pursuing 4th Semester</div>
+                    <p class="details">Affiliated with Abdul Kalam Technical University, Lucknow | Grade: A</p>
+                </div>
+                
+                <div class="education-card animate-on-scroll">
+                    <span class="icon">📚</span>
+                    <h3>BCA (Bachelor of Computer Applications)</h3>
+                    <div class="institution">Shri Ram Group of College, Muzaffarnagar</div>
+                    <div class="year">2021 – 2024 | Completed</div>
+                    <p class="details">Affiliated with Maa Shakumbari University, Sharanpur | Grade: A</p>
+                </div>
+                
+                <div class="education-card animate-on-scroll">
+                    <span class="icon">🏫</span>
+                    <h3>Intermediate (UP Board)</h3>
+                    <div class="institution">DAV Inter College, Muzaffarnagar</div>
+                    <div class="year">2019 – 2021 | Completed</div>
+                    <p class="details">Grade: A</p>
+                </div>
+                
+                <div class="education-card animate-on-scroll">
+                    <span class="icon">📖</span>
+                    <h3>High School (UP Board)</h3>
+                    <div class="institution">Kunwar Jagdish Prasad Sanatan Dharam High School, Muzaffarnagar</div>
+                    <div class="year">2017 – 2019 | Completed</div>
+                    <p class="details">Grade: A</p>
+                </div>
+            </div>
+            
+            <h3 style="text-align: center; font-size: 1.5rem; margin: 3rem 0 1.5rem;">Certifications</h3>
+            <div class="cert-grid">
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">🏆</span>
+                    <div>
+                        <h4>TCS iON Career Edge for Youngsters</h4>
+                        <p class="issuer">TCS iON</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">📜</span>
+                    <div>
+                        <h4>Microsoft AI Course</h4>
+                        <p class="issuer">LinkedIn Learning</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">📈</span>
+                    <div>
+                        <h4>HP Marketing Course</h4>
+                        <p class="issuer">HP</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">🐍</span>
+                    <div>
+                        <h4>Python Course</h4>
+                        <p class="issuer">GUVI</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">🥈</span>
+                    <div>
+                        <h4>CG Coding Competition</h4>
+                        <p class="issuer">Tech Innovation Club, MCA | 2nd Position at ABESIT</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card animate-on-scroll">
+                    <span class="icon">📊</span>
+                    <div>
+                        <h4>30 Days Data Analytics Course</h4>
+                        <p class="issuer">Professional Certification</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Featured <span class="highlight">Projects</span></h2>
+            <p class="section-subtitle animate-on-scroll">Some of my recent work</p>
+            
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🛒</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Full Stack Ecommerce Website</h3>
+                        <p>Complete e-commerce solution with product management, cart, checkout, and payment integration.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🌐</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Web Development Clones</h3>
+                        <p>Replica websites of popular platforms including responsive design and interactive features.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">💎</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Gem Certification Website</h3>
+                        <p>Professional certification platform for gem and jewelry authentication and verification.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">✈️</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Travel Website</h3>
+                        <p>Modern travel booking website with destination listings, package tours, and booking functionality.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">📚</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Library Management System</h3>
+                        <p>Complete library system with book tracking, member management, and issue/return functionality.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>MySQL</span>
+                            <span>Swing</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🏥</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Patient Management System</h3>
+                        <p>Healthcare patient management with appointments, records, and billing functionality.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🏠</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>SmartRent AI Prediction System</h3>
+                        <p>ML-powered rental price prediction system for property recommendations using AI.</p>
+                        <div class="project-tech">
+                            <span>MERN Stack</span>
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">Demo</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🏏</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cricket Score Dashboard</h3>
+                        <p>Interactive cricket score analytics and visualization dashboard with real-time data.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>Data Visualization</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">View</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">🥛</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dairy Technology Dashboard</h3>
+                        <p>Data analytics dashboard for dairy production, inventory, and sales analysis.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>Data Analysis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">View</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <span class="icon">📈</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sales Record Dashboard</h3>
+                        <p>Comprehensive sales analytics dashboard with charts, trends, and business insights.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>Dashboard</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="demo">View</a>
+                            <a href="#" class="code">Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-wrapper animate-on-scroll">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's talk!</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info-section">
+                        <div class="contact-intro">
+                            <h3>Let's work together</h3>
+                            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                        </div>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item-modern">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Follow Me</h4>
+                                    <p>@amanverma</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item-modern">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <p>vamanverma161@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item-modern">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone</h4>
+                                    <p>+91 8938034727</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item-modern">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Dasna Gate, Ghaziabad</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item-modern">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Date of Birth</h4>
+                                    <p>04 Nov 2003</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links-modern">
+                            <a href="#" class="social-btn" title="Portfolio">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            </a>
+                            <a href="#" class="social-btn" title="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                            <a href="#" class="social-btn" title="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-section">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <input type="text" id="name" name="name" required placeholder=" ">
+                                    <label for="name">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <input type="email" id="email" name="email" required placeholder=" ">
+                                    <label for="email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <input type="text" id="subject" name="subject" required placeholder=" ">
+                                    <label for="subject">Subject</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                    <label for="message">Your Message</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="submit-btn">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Amazing Footer -->
+    <footer class="amazing-footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C480,150 960,-20 1440,64 L1440,120 L0,120 Z" fill="rgba(255,255,255,0.3)"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-text">AMAN</span>
+                        <span class="logo-highlight">VERMA</span>
+                    </a>
+                    <p class="footer-tagline">Frontend Developer & Data Analytics enthusiast specializing in 3D web experiences and Power BI dashboards.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" title="Portfolio">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-section">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#hero">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>More</h4>
+                        <ul>
+                            <li><a href="#experience">Experience</a></li>
+                            <li><a href="#education">Education</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Resume</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Get In Touch</h4>
+                    <p class="contact-text">Interested in working together? Let's connect!</p>
+                    <a href="mailto:vamanverma161@gmail.com" class="footer-email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        vamanverma161@gmail.com
+                    </a>
+                    <div class="availability-badge">
+                        <span class="status-dot"></span>
+                        <span>Available for freelance</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 <strong>AMAN VERMA</strong>. All rights reserved.</p>
+                <p class="made-with">Made with <span class="heart">❤</span> and lots of coffee</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
